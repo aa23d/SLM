@@ -1,0 +1,6 @@
+```
+# Don't upload the giant weights file
+model_weights.pth
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
