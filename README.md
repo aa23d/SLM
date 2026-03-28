@@ -15,8 +15,11 @@ pip install torch tiktoken
 python run.py
 
 ## Download Weights
-Coming soon on HuggingFace
+https://huggingface.co/aashu1/aashu-slm/tree/main
 
 ## Example Output
 Prompt: "Once upon a time"
 Once upon a time, there were two friends, Timmy and Lucy...
+##
+Google Colab Link
+colab.research.google.com/drive/1k4G3G5MxYLxawmPfAknUN7dbbmyqldQv?usp=sharing#scrollTo=8WnTrpndPDhN
